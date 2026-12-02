@@ -1,0 +1,15 @@
+logLevel: warn
+rtspAddress: 127.0.0.1:18791
+rtspTransports: [tcp]
+rtmp: false
+srt: false
+webrtc: false
+moq: false
+hlsAddress: 127.0.0.1:18792
+hlsAlwaysRemux: true
+hlsVariant: lowLatency
+hlsSegmentCount: 7
+hlsSegmentDuration: 1s
+hlsPartDuration: 200ms
+paths:
+  feed: {}
